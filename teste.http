@@ -1,0 +1,30 @@
+GET http://localhost:3366/produtos
+
+###
+
+GET http://localhost:3366/produtos/3
+
+###
+
+GET http://localhost:3366/produtos/999
+
+###
+
+POST http://localhost:3366/produtos
+Content-Type: application/json
+
+{
+  "nome": "Marca-texto amarelo",
+  "categoria": "Papelaria",
+  "preco": 5.9,
+  "estoque": 50
+}
+
+###
+
+POST http://localhost:3366/produtos
+Content-Type: application/json
+
+{
+  "nome": "Lápis preto HB"
+}
